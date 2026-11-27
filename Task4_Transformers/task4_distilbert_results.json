@@ -1,0 +1,11 @@
+{
+    "model": "DistilBERT",
+    "accuracy": 0.855,
+    "macro_f1": 0.786178885947456,
+    "training_time_seconds": 544.56,
+    "inference_time_seconds": 2.1408,
+    "inference_samples": 100,
+    "epochs": 2,
+    "training_samples": 3200,
+    "validation_samples": 800
+}

@@ -1,0 +1,5 @@
+Metric,TF-IDF,DistilBERT
+Accuracy,0.8700,0.8550
+Macro F1,0.8459,0.7862
+Training Time (seconds),1.3518,544.56
+Inference Time (seconds),0.0763,2.1408

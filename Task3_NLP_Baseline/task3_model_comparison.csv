@@ -1,0 +1,3 @@
+Model,Accuracy,Macro F1,Training Time (seconds),Inference Time (seconds)
+TF-IDF + Logistic Regression,0.87,0.8459181759475197,1.3517765998840332,0.0762934684753418
+GloVe + Logistic Regression,0.4084375,0.3671183557209923,0.7779526710510254,0.0

@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+
+# Large DistilBERT training checkpoints
+Task4_Transformers/training_checkpoints/
+
+# Large fine-tuned model weights
+Task4_Transformers/distilbert_emotion_model/model.safetensors
